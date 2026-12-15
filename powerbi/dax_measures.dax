@@ -1,0 +1,249 @@
+// =============================================================================
+// dax_measures.dax
+// Power BI DAX Measure Library for IPL Player Performance Dashboard
+// Tables: FACT_PLAYER_MATCH, FACT_DELIVERY, DIM_PLAYER, DIM_SEASON, DIM_TEAM, DIM_VENUE
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. BATTING KPIs (Player Card & Leaderboards)
+// -----------------------------------------------------------------------------
+Matches Played =
+COUNTROWS(FACT_PLAYER_MATCH)
+
+Innings Batted =
+SUM(FACT_PLAYER_MATCH[batted_flag])
+
+Not Outs =
+SUM(FACT_PLAYER_MATCH[not_out_flag])
+
+Dismissals =
+SUM(FACT_PLAYER_MATCH[was_dismissed])
+
+Runs Scored =
+SUM(FACT_PLAYER_MATCH[runs_scored])
+
+Balls Faced =
+SUM(FACT_PLAYER_MATCH[balls_faced])
+
+// Safe against unbeaten slices (Dismissals = 0 -> BLANK instead of Infinity/Error)
+Batting Average =
+DIVIDE([Runs Scored], [Dismissals], BLANK())
+
+Batting Average Display =
+VAR avgVal = [Batting Average]
+RETURN
+IF(ISBLANK(avgVal), "Unbeaten (—)", FORMAT(avgVal, "0.00"))
+
+// Safe against 0-ball non-striker innings or missing balls data
+Batting Strike Rate =
+DIVIDE([Runs Scored] * 100.0, [Balls Faced], BLANK())
+
+Fours =
+SUM(FACT_PLAYER_MATCH[fours])
+
+Sixes =
+SUM(FACT_PLAYER_MATCH[sixes])
+
+Boundary Runs =
+([Fours] * 4) + ([Sixes] * 6)
+
+Boundary % =
+DIVIDE([Boundary Runs] * 100.0, [Runs Scored], BLANK())
+
+Fifties =
+SUM(FACT_PLAYER_MATCH[is_fifty])
+
+Hundreds =
+SUM(FACT_PLAYER_MATCH[is_hundred])
+
+Highest Score Value =
+CALCULATE(
+    MAX(FACT_PLAYER_MATCH[runs_scored]),
+    FACT_PLAYER_MATCH[batted_flag] = 1
+)
+
+Highest Score Display =
+VAR maxRuns = [Highest Score Value]
+VAR wasNotOutInMax =
+    CALCULATE(
+        MAX(FACT_PLAYER_MATCH[not_out_flag]),
+        FACT_PLAYER_MATCH[batted_flag] = 1,
+        FACT_PLAYER_MATCH[runs_scored] = maxRuns
+    )
+RETURN
+IF(
+    ISBLANK(maxRuns),
+    "—",
+    FORMAT(maxRuns, "0") & IF(wasNotOutInMax = 1, "*", "")
+)
+
+POTM Awards =
+SUM(FACT_PLAYER_MATCH[is_player_of_match])
+
+// -----------------------------------------------------------------------------
+// 2. BOWLING KPIs (Player Card & Leaderboards)
+// -----------------------------------------------------------------------------
+Innings Bowled =
+SUM(FACT_PLAYER_MATCH[bowled_flag])
+
+Legal Balls Bowled =
+SUM(FACT_PLAYER_MATCH[legal_balls_bowled])
+
+Overs Bowled (Decimal) =
+DIVIDE([Legal Balls Bowled], 6.0, 0)
+
+Overs Bowled Display =
+VAR balls = [Legal Balls Bowled]
+VAR completedOvers = INT(DIVIDE(balls, 6, 0))
+VAR remBalls = MOD(balls, 6)
+RETURN
+FORMAT(completedOvers, "0") & "." & FORMAT(remBalls, "0")
+
+Runs Conceded =
+SUM(FACT_PLAYER_MATCH[runs_conceded])
+
+Wickets Taken =
+SUM(FACT_PLAYER_MATCH[wickets_taken])
+
+Economy Rate =
+DIVIDE([Runs Conceded], [Overs Bowled (Decimal)], BLANK())
+
+Bowling Average =
+DIVIDE([Runs Conceded], [Wickets Taken], BLANK())
+
+Bowling Strike Rate =
+DIVIDE([Legal Balls Bowled], [Wickets Taken], BLANK())
+
+Dot Balls Bowled =
+SUM(FACT_PLAYER_MATCH[dot_balls_bowled])
+
+Dot Ball % =
+DIVIDE([Dot Balls Bowled] * 100.0, [Legal Balls Bowled], BLANK())
+
+Four-Wicket Hauls =
+SUM(FACT_PLAYER_MATCH[is_four_wickets])
+
+Five-Wicket Hauls =
+SUM(FACT_PLAYER_MATCH[is_five_wickets])
+
+// -----------------------------------------------------------------------------
+// 3. FIELDING & RANKING MEASURES (Handles Ties via DENSE Rank)
+// -----------------------------------------------------------------------------
+Catches =
+SUM(FACT_PLAYER_MATCH[catches_taken])
+
+Stumpings =
+SUM(FACT_PLAYER_MATCH[stumpings_made])
+
+Run Outs =
+SUM(FACT_PLAYER_MATCH[run_outs_assisted])
+
+Season Batting Rank (Dense) =
+IF(
+    [Innings Batted] > 0,
+    RANKX(
+        ALLSELECTED(DIM_PLAYER[player_name]),
+        [Runs Scored],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)
+
+Season Bowling Rank (Dense) =
+IF(
+    [Innings Bowled] > 0,
+    RANKX(
+        ALLSELECTED(DIM_PLAYER[player_name]),
+        [Wickets Taken],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)
+
+// -----------------------------------------------------------------------------
+// 4. PHASE SPLIT MEASURES (From FACT_DELIVERY, Regular Innings Only)
+// -----------------------------------------------------------------------------
+Phase Runs =
+CALCULATE(
+    SUM(FACT_DELIVERY[runs_off_bat]),
+    FACT_DELIVERY[is_super_over] = 0
+)
+
+Phase Balls Faced =
+CALCULATE(
+    SUM(FACT_DELIVERY[is_batter_ball]),
+    FACT_DELIVERY[is_super_over] = 0
+)
+
+Phase Strike Rate =
+DIVIDE([Phase Runs] * 100.0, [Phase Balls Faced], BLANK())
+
+// -----------------------------------------------------------------------------
+// 5. PLAYER COMPARISON MEASURES (Disconnected Slicer Tables: Player_A, Player_B)
+// Create in Power BI Modeling -> New Table:
+//   Player_A = DISTINCT(DIM_PLAYER[player_name])
+//   Player_B = DISTINCT(DIM_PLAYER[player_name])
+// -----------------------------------------------------------------------------
+Player A Runs =
+CALCULATE(
+    [Runs Scored],
+    TREATAS(VALUES(Player_A[player_name]), DIM_PLAYER[player_name])
+)
+
+Player B Runs =
+CALCULATE(
+    [Runs Scored],
+    TREATAS(VALUES(Player_B[player_name]), DIM_PLAYER[player_name])
+)
+
+Player A Batting Avg =
+CALCULATE(
+    [Batting Average],
+    TREATAS(VALUES(Player_A[player_name]), DIM_PLAYER[player_name])
+)
+
+Player B Batting Avg =
+CALCULATE(
+    [Batting Average],
+    TREATAS(VALUES(Player_B[player_name]), DIM_PLAYER[player_name])
+)
+
+Player A Strike Rate =
+CALCULATE(
+    [Batting Strike Rate],
+    TREATAS(VALUES(Player_A[player_name]), DIM_PLAYER[player_name])
+)
+
+Player B Strike Rate =
+CALCULATE(
+    [Batting Strike Rate],
+    TREATAS(VALUES(Player_B[player_name]), DIM_PLAYER[player_name])
+)
+
+Player A Wickets =
+CALCULATE(
+    [Wickets Taken],
+    TREATAS(VALUES(Player_A[player_name]), DIM_PLAYER[player_name])
+)
+
+Player B Wickets =
+CALCULATE(
+    [Wickets Taken],
+    TREATAS(VALUES(Player_B[player_name]), DIM_PLAYER[player_name])
+)
+
+Player A Economy =
+CALCULATE(
+    [Economy Rate],
+    TREATAS(VALUES(Player_A[player_name]), DIM_PLAYER[player_name])
+)
+
+Player B Economy =
+CALCULATE(
+    [Economy Rate],
+    TREATAS(VALUES(Player_B[player_name]), DIM_PLAYER[player_name])
+)

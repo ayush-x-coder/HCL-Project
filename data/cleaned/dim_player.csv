@@ -1,0 +1,821 @@
+player_id,player_name,primary_role,first_season,last_season,total_matches
+1,A Ashish Reddy,Bowler,2012,2016,31
+2,A Badoni,Batter,2022,2026,66
+3,A Chandila,Bowler,2012,2013,12
+4,A Chopra,Batter / Squad,2008,2009,7
+5,A Choudhary,Bowler,2017,2017,5
+6,A Dananjaya,Bowler,2018,2018,1
+7,A Flintoff,Bowler,2009,2009,3
+8,A Kamboj,Bowler,2024,2026,25
+9,A Kumble,Bowler,2008,2010,42
+10,A Manohar,Batter,2022,2025,27
+11,A Mhatre,Batter,2025,2026,13
+12,A Mishra,Bowler,2008,2024,162
+13,A Mithun,Bowler,2009,2013,16
+14,A Mukund,Batter / Squad,2008,2013,3
+15,A Nehra,Bowler,2008,2017,88
+16,A Nel,Batter / Squad,2008,2008,1
+17,A Nortje,Bowler,2020,2026,49
+18,A Raghuvanshi,Batter,2024,2026,35
+19,A Singh,Bowler,2009,2012,23
+20,A Symonds,All-Rounder,2008,2011,39
+21,A Tomar,Batter / Squad,2022,2022,1
+22,A Uniyal,Bowler,2010,2010,2
+23,A Zampa,Bowler,2016,2025,22
+24,AA Bilakhia,Batter / Squad,2009,2010,7
+25,AA Chavan,Bowler,2011,2013,13
+26,AA Jhunjhunwala,Batter,2010,2012,21
+27,AA Kazi,Batter / Squad,2011,2011,1
+28,AA Kulkarni,Batter / Squad,2024,2026,4
+29,AA Noffke,Bowler,2008,2008,1
+30,AB Agarkar,Bowler,2008,2013,42
+31,AB Barath,Batter / Squad,2010,2010,3
+32,AB Dinda,Bowler,2008,2017,78
+33,AB McDonald,Bowler,2009,2013,10
+34,AB de Villiers,Wicketkeeper Batter,2008,2021,183
+35,AC Blizzard,Batter,2011,2012,7
+36,AC Gilchrist,Wicketkeeper Batter,2008,2013,80
+37,AC Thomas,Bowler,2011,2012,15
+38,AC Voges,Batter,2010,2010,9
+39,AD Hales,Batter,2018,2018,6
+40,AD Mascarenhas,Bowler,2008,2013,13
+41,AD Mathews,All-Rounder,2009,2017,49
+42,AD Nath,Batter / Squad,2016,2019,14
+43,AD Russell,All-Rounder,2012,2025,139
+44,AF Milne,Bowler,2016,2026,11
+45,AG Murtaza,Bowler,2010,2013,12
+46,AG Paunikar,Batter / Squad,2010,2011,5
+47,AJ Finch,Batter,2010,2022,92
+48,AJ Hosein,Bowler,2023,2026,8
+49,AJ Turner,Batter / Squad,2019,2024,6
+50,AJ Tye,Bowler,2017,2022,30
+51,AK Markram,Batter,2021,2026,69
+52,AL Menaria,Batter,2011,2013,29
+53,AM Ghazanfar,Bowler,2026,2026,11
+54,AM Nayar,Batter,2008,2014,60
+55,AM Rahane,Batter,2008,2026,212
+56,AM Salvi,Bowler,2009,2011,7
+57,AN Ahmed,Bowler,2010,2015,17
+58,AN Ghosh,Batter / Squad,2009,2009,2
+59,AP Dole,Bowler,2010,2010,3
+60,AP Majumdar,Batter / Squad,2012,2012,4
+61,AP Tare,Wicketkeeper Batter,2010,2017,35
+62,AR Bawne,Batter / Squad,2017,2017,1
+63,AR Patel,All-Rounder,2014,2026,177
+64,AS Joseph,Bowler,2019,2024,22
+65,AS Rajpoot,Bowler,2013,2020,29
+66,AS Raut,Batter,2009,2011,22
+67,AS Roy,Bowler,2019,2026,25
+68,AS Yadav,Batter / Squad,2008,2008,8
+69,AT Carey,Batter / Squad,2020,2020,3
+70,AT Rayudu,Batter,2010,2023,204
+71,AU Rashid,Bowler,2021,2023,3
+72,AUK Pathan,Bowler,2011,2012,8
+73,AV Wankhade,Batter / Squad,0,0,0
+74,Abdul Basith,Batter / Squad,2023,2023,1
+75,Abdul Samad,Batter,2020,2026,71
+76,Abdur Razzak,Batter / Squad,2008,2008,1
+77,Abhinandan Singh,Bowler,2026,2026,3
+78,Abhishek Sharma,All-Rounder,2018,2026,92
+79,Abishek Porel,Batter,2023,2026,36
+80,Akash Deep,Bowler,2022,2025,14
+81,Akash Madhwal,Bowler,2023,2025,17
+82,Akash Singh,Bowler,2021,2026,12
+83,Akshat Raghuwanshi,Batter / Squad,2026,2026,3
+84,Aman Hakim Khan,Batter,2022,2023,12
+85,Anand Rajan,Bowler,2011,2013,8
+86,Aniket Verma,Batter,2025,2026,24
+87,Anirudh Singh,Batter / Squad,2010,2010,5
+88,Ankit Sharma,Bowler,2012,2018,22
+89,Ankit Soni,Bowler,2017,2017,7
+90,Anmolpreet Singh,Batter,2021,2024,9
+91,Anuj Rawat,Batter,2021,2024,24
+92,Anureet Singh,Bowler,2009,2018,23
+93,Arjun Tendulkar,Bowler,2023,2026,6
+94,Arshad Khan,Bowler,2023,2026,26
+95,Arshad Khan (2),Batter / Squad,2024,2024,1
+96,Arshdeep Singh,Bowler,2019,2026,97
+97,Ashok Sharma,Bowler,2026,2026,6
+98,Ashutosh Sharma,Batter,2024,2026,32
+99,Ashwani Kumar,Bowler,2025,2026,10
+100,Atharva Taide,Batter,2023,2025,10
+101,Auqib Nabi,Bowler,2026,2026,5
+102,Avesh Khan,Bowler,2017,2026,82
+103,Azhar Mahmood,Bowler,2012,2015,23
+104,Azmatullah Omarzai,Bowler,2024,2026,20
+105,B Akhil,Bowler,2008,2011,15
+106,B Aparajith,Batter / Squad,0,0,0
+107,B Chipli,Batter,2008,2013,23
+108,B Geeves,Bowler,2008,2008,2
+109,B Indrajith,Batter / Squad,2022,2022,3
+110,B Kumar,Bowler,2011,2026,206
+111,B Laughlin,Bowler,2013,2018,9
+112,B Lee,Bowler,2008,2013,38
+113,B Muzarabani,Bowler,2026,2026,2
+114,B Sai Sudharsan,Batter,2022,2026,57
+115,B Stanlake,Bowler,2017,2018,6
+116,B Sumanth,Batter / Squad,2010,2010,5
+117,BA Bhatt,Bowler,2011,2013,17
+118,BA Stokes,All-Rounder,2017,2023,45
+119,BAW Mendis,Bowler,2008,2013,10
+120,BB McCullum,Wicketkeeper Batter,2008,2018,109
+121,BB Samantray,Batter,2012,2013,9
+122,BB Sran,Bowler,2015,2019,24
+123,BCJ Cutting,Bowler,2014,2019,21
+124,BE Hendricks,Bowler,2014,2015,7
+125,BJ Dwarshuis,Bowler,2026,2026,1
+126,BJ Haddin,Batter / Squad,2011,2011,1
+127,BJ Hodge,Batter,2008,2014,66
+128,BJ Rohrer,Batter,2013,2013,8
+129,BKG Mendis,Batter / Squad,2025,2025,1
+130,BMAJ Mendis,Bowler,2013,2013,3
+131,BR Dunk,Batter / Squad,2014,2014,3
+132,BR Sharath,Batter / Squad,2024,2024,1
+133,BW Hilfenhaus,Bowler,2012,2014,17
+134,Basil Thampi,Bowler,2017,2022,25
+135,Bipul Sharma,Bowler,2010,2017,33
+136,Brijesh Sharma,Bowler,2026,2026,13
+137,C Bosch,Bowler,2025,2026,9
+138,C Connolly,Batter,2026,2026,14
+139,C Ganapathy,Batter / Squad,2010,2010,1
+140,C Green,All-Rounder,2023,2026,43
+141,C Madan,Batter / Squad,2010,2010,1
+142,C Munro,Batter,2016,2019,13
+143,C Nanda,Bowler,2009,2009,3
+144,C Sakariya,Bowler,2021,2025,20
+145,C de Grandhomme,Bowler,2017,2019,25
+146,CA Ingram,Batter,2011,2019,15
+147,CA Lynn,Batter,2012,2021,42
+148,CA Pujara,Batter,2010,2014,30
+149,CH Gayle,All-Rounder,2009,2021,141
+150,CH Morris,All-Rounder,2013,2021,81
+151,CJ Anderson,Batter,2014,2018,30
+152,CJ Dala,Batter / Squad,2018,2018,1
+153,CJ Ferguson,Batter / Squad,2011,2012,9
+154,CJ Green,Batter / Squad,2020,2020,1
+155,CJ Jordan,Bowler,2016,2023,34
+156,CJ McKay,Bowler,2012,2012,2
+157,CK Kapugedera,Batter / Squad,2008,2008,5
+158,CK Langeveldt,Bowler,2009,2011,7
+159,CL White,Batter,2008,2013,47
+160,CM Gautam,Batter,2013,2015,13
+161,CR Brathwaite,Bowler,2016,2019,16
+162,CR Woakes,Bowler,2017,2021,21
+163,CRD Fernando,Bowler,2008,2010,10
+164,CV Varun,Bowler,2019,2026,94
+165,D Brevis,Batter,2022,2026,27
+166,D Ferreira,Batter,2024,2026,18
+167,D Jansen,Bowler,2023,2023,1
+168,D Kalyankrishna,Bowler,2008,2008,3
+169,D Madushanka,Bowler,2026,2026,1
+170,D Padikkal,Batter,2020,2026,90
+171,D Pretorius,Bowler,2022,2023,7
+172,D Salunkhe,Bowler,2008,2008,6
+173,D Wiese,Bowler,2015,2023,18
+174,D du Preez,Bowler,2009,2009,2
+175,DA Miller,Batter,2012,2026,152
+176,DA Payne,Bowler,2026,2026,2
+177,DA Warner,Batter,2009,2024,184
+178,DAJ Bracewell,Bowler,2012,2012,1
+179,DB Das,Batter,2008,2013,31
+180,DB Ravi Teja,Batter,2008,2013,32
+181,DE Bollinger,Bowler,2010,2012,27
+182,DG Nalkande,Bowler,2022,2024,6
+183,DH Yagnik,Batter,2011,2014,25
+184,DJ Bravo,All-Rounder,2008,2022,160
+185,DJ Harris,Batter,2012,2012,4
+186,DJ Hooda,All-Rounder,2015,2025,125
+187,DJ Hussey,All-Rounder,2008,2014,64
+188,DJ Jacobs,Batter / Squad,2011,2012,7
+189,DJ Malan,Batter / Squad,2021,2021,1
+190,DJ Mitchell,Batter,2022,2024,15
+191,DJ Muthuswami,Bowler,2015,2015,6
+192,DJ Thornely,Bowler,2008,2008,6
+193,DJ Willey,Bowler,2018,2023,11
+194,DJG Sammy,Bowler,2013,2015,22
+195,DJM Short,Batter,2018,2018,7
+196,DL Chahar,Bowler,2016,2026,103
+197,DL Vettori,Bowler,2008,2012,34
+198,DM Bravo,Batter / Squad,2017,2017,1
+199,DNT Zoysa,Bowler,2008,2008,3
+200,DP Conway,Batter,2022,2025,29
+201,DP Nannes,Bowler,2009,2013,29
+202,DP Vijaykumar,Bowler,2008,2008,9
+203,DPMD Jayawardene,Batter,2008,2013,80
+204,DR Martyn,Batter / Squad,2010,2010,1
+205,DR Sams,Bowler,2020,2022,16
+206,DR Shorey,Batter / Squad,2018,2019,2
+207,DR Smith,All-Rounder,2008,2017,91
+208,DS Kulkarni,Bowler,2008,2021,92
+209,DS Lehmann,Batter / Squad,2008,2008,2
+210,DS Rathi,Bowler,2025,2026,23
+211,DT Christian,All-Rounder,2011,2021,49
+212,DT Patil,Batter / Squad,2008,2008,2
+213,DV Malewar,Batter / Squad,2026,2026,2
+214,DW Steyn,Bowler,2008,2020,95
+215,Dhruv Jurel,Batter,2023,2026,57
+216,E Lewis,Batter,2018,2022,27
+217,E Malinga,Bowler,2025,2026,22
+218,EJG Morgan,Batter,2010,2021,83
+219,ER Dwivedi,Batter / Squad,2016,2016,4
+220,F Behardien,Batter / Squad,2016,2016,3
+221,F du Plessis,Batter,2012,2025,154
+222,FA Allen,Bowler,2021,2022,5
+223,FH Allen,Batter,2026,2026,11
+224,FH Edwards,Bowler,2009,2009,6
+225,FY Fazal,Batter,2010,2011,12
+226,Fazalhaq Farooqi,Bowler,2022,2025,12
+227,G Coetzee,Bowler,2024,2025,14
+228,G Gambhir,Batter,2008,2018,154
+229,GB Hogg,Bowler,2012,2016,21
+230,GC Smith,Batter,2008,2011,29
+231,GC Viljoen,Bowler,2019,2019,6
+232,GD McGrath,Bowler,2008,2008,14
+233,GD Phillips,Batter,2021,2026,14
+234,GF Linde,Bowler,2026,2026,3
+235,GH Vihari,Batter,2013,2019,24
+236,GHS Garton,Bowler,2021,2021,5
+237,GJ Bailey,Batter,2009,2016,40
+238,GJ Maxwell,All-Rounder,2012,2025,141
+239,GR Napier,Bowler,2009,2009,1
+240,GS Sandhu,Bowler,2015,2015,3
+241,Gagandeep Singh,Bowler,2008,2008,4
+242,Gulbadin Naib,Batter / Squad,2024,2024,2
+243,Gurjapneet Singh,Bowler,2026,2026,8
+244,Gurkeerat Singh,Batter,2012,2020,41
+245,Gurnoor Brar,Batter / Squad,2023,2023,1
+246,H Das,Batter / Squad,2008,2008,1
+247,H Klaasen,Wicketkeeper Batter,2018,2026,64
+248,H Sharma,Bowler,2023,2024,2
+249,HC Brook,Batter,2023,2023,11
+250,HE van der Dussen,Batter / Squad,2022,2022,3
+251,HF Gurney,Bowler,2019,2019,8
+252,HH Gibbs,Batter,2008,2012,36
+253,HH Pandya,All-Rounder,2015,2026,162
+254,HM Amla,Batter,2016,2017,16
+255,HR Shokeen,Bowler,2022,2023,13
+256,HV Patel,Bowler,2012,2026,123
+257,Harbhajan Singh,All-Rounder,2008,2021,163
+258,Harmeet Singh,Bowler,2009,2013,27
+259,Harmeet Singh (2),Bowler,2013,2013,1
+260,Harpreet Brar,Bowler,2019,2026,51
+261,Harpreet Singh,Batter,2010,2024,9
+262,Harsh Dubey,Bowler,2025,2026,11
+263,Harshit Rana,Bowler,2022,2025,33
+264,Himmat Singh,Batter / Squad,2025,2026,9
+265,I Malhotra,Batter / Squad,2011,2011,1
+266,I Sharma,Bowler,2008,2025,117
+267,I Udana,Bowler,2020,2020,10
+268,IC Pandey,Bowler,2013,2015,25
+269,IC Porel,Bowler,2021,2021,1
+270,IK Pathan,All-Rounder,2008,2017,103
+271,IR Jaggi,Batter / Squad,2011,2017,7
+272,IS Sodhi,Bowler,2018,2019,8
+273,Imran Tahir,Bowler,2014,2021,59
+274,Iqbal Abdulla,Bowler,2008,2017,49
+275,Ishan Kishan,Wicketkeeper Batter,2016,2026,134
+276,J Arunkumar,Batter / Squad,2008,2008,3
+277,J Botha,All-Rounder,2009,2015,34
+278,J Fraser-McGurk,Batter,2024,2025,15
+279,J Little,Bowler,2023,2024,11
+280,J Overton,Bowler,2025,2026,13
+281,J Suchith,Bowler,2015,2022,22
+282,J Syed Mohammad,Bowler,2011,2013,11
+283,J Theron,Bowler,2010,2015,10
+284,J Yadav,Bowler,2015,2023,20
+285,JA Duffy,Bowler,2026,2026,6
+286,JA Morkel,All-Rounder,2008,2016,90
+287,JA Richardson,Bowler,2021,2024,4
+288,JC Archer,Bowler,2018,2026,68
+289,JC Buttler,Batter,2016,2026,138
+290,JD Ryder,Batter,2009,2012,29
+291,JD Unadkat,Bowler,2010,2026,116
+292,JDP Oram,Bowler,2008,2013,18
+293,JDS Neesham,Bowler,2014,2022,14
+294,JE Root,Batter / Squad,2023,2023,3
+295,JE Taylor,Bowler,2011,2011,5
+296,JEC Franklin,Batter,2011,2012,20
+297,JG Bethell,Batter,2025,2026,9
+298,JH Kallis,All-Rounder,2008,2014,98
+299,JJ Bumrah,Bowler,2013,2026,158
+300,JJ Roy,Batter,2017,2023,21
+301,JJ van der Wath,Bowler,2011,2011,3
+302,JL Denly,Batter / Squad,2019,2019,1
+303,JL Pattinson,Bowler,2020,2020,10
+304,JM Bairstow,Batter,2019,2025,52
+305,JM Cox,Batter / Squad,0,0,0
+306,JM Kemp,Bowler,2010,2010,5
+307,JM Sharma,Wicketkeeper Batter,2022,2026,71
+308,JO Holder,Bowler,2013,2026,57
+309,JP Behrendorff,Bowler,2019,2023,17
+310,JP Duminy,All-Rounder,2009,2018,83
+311,JP Faulkner,All-Rounder,2011,2017,60
+312,JP Inglis,Batter,2025,2026,17
+313,JPR Scantlebury-Searles,Bowler,2018,2018,4
+314,JR Hazlewood,Bowler,2020,2026,52
+315,JR Hopes,All-Rounder,2008,2011,21
+316,JR Philippe,Batter / Squad,2020,2020,5
+317,JW Hastings,Bowler,2014,2016,3
+318,Jalaj S Saxena,Batter / Squad,2021,2021,1
+319,Jaskaran Singh,Bowler,2009,2010,8
+320,Joginder Sharma,Bowler,2008,2011,16
+321,K Goel,Batter,2008,2010,22
+322,K Gowtham,Bowler,2018,2024,36
+323,K Kartikeya,Bowler,2022,2025,16
+324,K Khejroliya,Bowler,2018,2026,9
+325,K Rabada,Bowler,2017,2026,101
+326,K Santokie,Bowler,2014,2014,2
+327,K Upadhyay,Bowler,2012,2013,3
+328,K Yadav,Bowler,2021,2023,3
+329,KA Jamieson,Bowler,2021,2026,15
+330,KA Maharaj,Bowler,2024,2024,2
+331,KA Pollard,All-Rounder,2010,2022,189
+332,KAJ Roach,Bowler,2010,2010,2
+333,KB Arun Karthik,Batter / Squad,2010,2013,17
+334,KC Cariappa,Bowler,2015,2019,11
+335,KC Sangakkara,Wicketkeeper Batter,2008,2013,71
+336,KD Karthik,Wicketkeeper Batter,2008,2024,257
+337,KH Devdhar,Batter / Squad,2011,2011,1
+338,KH Pandya,All-Rounder,2016,2026,158
+339,KJ Abbott,Bowler,2016,2016,5
+340,KK Ahmed,Bowler,2018,2026,76
+341,KK Cooper,Bowler,2012,2014,25
+342,KK Nair,Batter,2013,2026,86
+343,KL Nagarkoti,Bowler,2020,2022,12
+344,KL Rahul,Wicketkeeper Batter,2013,2026,160
+345,KM Asif,Bowler,2018,2023,7
+346,KM Jadhav,Wicketkeeper Batter,2010,2023,95
+347,KMA Paul,Bowler,2019,2019,8
+348,KMDN Kulasekara,Bowler,2011,2012,5
+349,KP Appanna,Bowler,2009,2012,13
+350,KP Pietersen,Batter,2009,2016,36
+351,KR Mayers,Batter,2023,2023,13
+352,KR Sen,Bowler,2022,2024,12
+353,KS Bharat,Batter,2021,2022,10
+354,KS Rathore,Batter / Squad,2025,2025,1
+355,KS Sharma,Batter / Squad,2022,2023,3
+356,KS Williamson,Batter,2015,2024,79
+357,KT Maphaka,Bowler,2024,2025,4
+358,KV Sharma,Bowler,2009,2025,90
+359,KW Richardson,Bowler,2013,2021,15
+360,Kamran Akmal,Batter,2008,2008,6
+361,Kamran Khan,Bowler,2009,2011,9
+362,Karanveer Singh,Bowler,2014,2015,9
+363,Karim Janat,Batter / Squad,2025,2025,1
+364,Kartik Sharma,Batter,2026,2026,11
+365,Kartik Tyagi,Bowler,2020,2026,34
+366,Krish Bhagat,Bowler,2026,2026,3
+367,Kuldeep Yadav,Bowler,2016,2026,111
+368,Kumar Kushagra,Batter / Squad,2024,2026,5
+369,L Ablish,Bowler,2010,2011,3
+370,L Balaji,Bowler,2008,2014,73
+371,L Ngidi,Bowler,2018,2026,28
+372,L Ronchi,Batter / Squad,2008,2009,5
+373,L Wood,Bowler,2024,2024,2
+374,LA Carseldine,Batter / Squad,2009,2009,5
+375,LA Pomersbach,Batter,2008,2013,17
+376,LB Williams,Bowler,2024,2024,2
+377,LE Plunkett,Bowler,2018,2018,7
+378,LG Pretorius,Batter / Squad,2026,2026,2
+379,LH Ferguson,Bowler,2017,2026,52
+380,LI Meriwala,Batter / Squad,2021,2021,1
+381,LJ Wright,Batter,2012,2013,7
+382,LMP Simmons,Batter,2014,2017,29
+383,LPC Silva,Batter / Squad,2008,2008,3
+384,LR Shukla,All-Rounder,2008,2014,47
+385,LRPL Taylor,Batter,2008,2014,55
+386,LS Livingstone,All-Rounder,2019,2026,51
+387,Lalit Yadav,Bowler,2021,2024,27
+388,Liton Das,Batter / Squad,2023,2023,1
+389,M Ashwin,Bowler,2016,2023,44
+390,M Jansen,Bowler,2021,2026,49
+391,M Kaif,Batter,2008,2012,29
+392,M Kartik,Bowler,2008,2014,56
+393,M Klinger,Batter / Squad,2011,2011,4
+394,M Manhas,Batter,2008,2014,55
+395,M Markande,Bowler,2018,2026,40
+396,M Morkel,Bowler,2009,2016,70
+397,M Muralitharan,Bowler,2008,2014,66
+398,M Ntini,Bowler,2008,2008,9
+399,M Pathirana,Bowler,2022,2026,33
+400,M Prasidh Krishna,Bowler,2018,2026,78
+401,M Rawat,Batter / Squad,2008,2013,18
+402,M Shahrukh Khan,Batter,2021,2026,64
+403,M Siddharth,Bowler,2024,2026,9
+404,M Theekshana,Bowler,2022,2025,38
+405,M Tiwari,Bowler,2025,2026,5
+406,M Vijay,Batter,2009,2020,106
+407,M Vohra,Batter,2013,2023,56
+408,M de Lange,Bowler,2012,2015,5
+409,MA Agarwal,Batter,2011,2025,130
+410,MA Khote,Bowler,2008,2008,4
+411,MA Starc,Bowler,2014,2026,58
+412,MA Wood,Bowler,2018,2023,5
+413,MB Parmar,Batter / Squad,2010,2010,1
+414,MC Henriques,All-Rounder,2009,2021,62
+415,MC Juneja,Batter,2013,2013,7
+416,MD Choudhary,Batter,2026,2026,10
+417,MD Mishra,Batter,2010,2012,18
+418,MD Shanaka,Bowler,2023,2026,10
+419,MDKJ Perera,Batter / Squad,2013,2013,2
+420,MEK Hussey,Batter,2008,2015,59
+421,MF Maharoof,Bowler,2008,2010,20
+422,MG Bracewell,Bowler,2023,2023,5
+423,MG Johnson,Bowler,2013,2018,54
+424,MG Neser,Bowler,2013,2013,1
+425,MJ Clarke,Bowler,2012,2012,6
+426,MJ Guptill,Batter,2016,2019,13
+427,MJ Henry,Bowler,2017,2026,9
+428,MJ Lumb,Batter,2010,2011,12
+429,MJ McClenaghan,Bowler,2015,2019,56
+430,MJ Owen,Batter / Squad,2025,2025,1
+431,MJ Santner,Bowler,2019,2026,35
+432,MJ Suthar,Bowler,2024,2026,5
+433,MK Lomror,Batter,2018,2024,40
+434,MK Pandey,Batter,2008,2026,180
+435,MK Tiwary,Batter,2008,2018,98
+436,ML Hayden,Batter,2008,2010,32
+437,MM Ali,All-Rounder,2018,2025,73
+438,MM Patel,Bowler,2008,2017,63
+439,MM Sharma,Bowler,2013,2025,120
+440,MN Samuels,Bowler,2012,2017,15
+441,MN van Wyk,Batter,2009,2009,5
+442,MP Breetzke,Batter / Squad,2025,2025,1
+443,MP Stoinis,All-Rounder,2016,2026,123
+444,MP Yadav,Bowler,2024,2026,10
+445,MR Marsh,All-Rounder,2010,2026,68
+446,MS Bhandage,Batter / Squad,2025,2025,1
+447,MS Bisla,Wicketkeeper Batter,2010,2015,39
+448,MS Dhoni,Wicketkeeper Batter,2008,2025,277
+449,MS Gony,Bowler,2008,2017,44
+450,MS Wade,Batter,2011,2024,15
+451,MV Boucher,Batter,2008,2011,31
+452,MW Short,Batter,2023,2026,9
+453,Mandeep Singh,Batter,2010,2023,111
+454,Mashrafe Mortaza,Bowler,2009,2009,1
+455,Mayank Dagar,Bowler,2023,2024,8
+456,Mayank Rawat,Batter / Squad,2026,2026,1
+457,Milind Kumar,Batter / Squad,0,0,0
+458,Misbah-ul-Haq,Batter,2008,2008,8
+459,Mohammad Ashraful,Batter / Squad,2009,2009,1
+460,Mohammad Asif,Bowler,2008,2008,8
+461,Mohammad Hafeez,Bowler,2008,2008,8
+462,Mohammad Nabi,Bowler,2017,2024,24
+463,Mohammed Shami,Bowler,2013,2026,132
+464,Mohammed Siraj,Bowler,2017,2026,125
+465,Mohit Rathee,Batter / Squad,2023,2023,1
+466,Mohsin Khan,Bowler,2022,2026,31
+467,Monu Kumar,Batter / Squad,2020,2020,1
+468,Mujeeb Ur Rahman,Bowler,2018,2025,20
+469,Mukesh Choudhary,Bowler,2022,2026,24
+470,Mukesh Kumar,Bowler,2023,2026,42
+471,Musheer Khan,Batter / Squad,2025,2025,1
+472,Mustafizur Rahman,Bowler,2016,2025,60
+473,N Burger,Bowler,2024,2026,18
+474,N Jagadeesan,Batter,2020,2023,13
+475,N Pooran,Batter,2019,2026,104
+476,N Rana,Batter,2016,2026,127
+477,N Saini,Batter,2012,2012,10
+478,N Sindhu,Batter / Squad,2026,2026,8
+479,N Thushara,Bowler,2024,2025,8
+480,N Wadhera,Batter,2023,2026,45
+481,NA Saini,Bowler,2019,2023,28
+482,NB Singh,Bowler,2017,2017,2
+483,ND Doshi,Bowler,2010,2011,4
+484,NJ Maddinson,Batter / Squad,2014,2015,3
+485,NJ Rimmington,Batter / Squad,2011,2011,1
+486,NK Patel,Batter / Squad,0,0,0
+487,NL McCullum,Bowler,2011,2011,2
+488,NLTC Perera,All-Rounder,2010,2016,37
+489,NM Coulter-Nile,Bowler,2013,2022,39
+490,NS Naik,Batter / Squad,2016,2020,4
+491,NT Ellis,Bowler,2021,2025,17
+492,NV Ojha,Wicketkeeper Batter,2009,2018,113
+493,Naman Dhir,Batter,2024,2026,37
+494,Navdeep Saini,Bowler,2021,2026,6
+495,Naveen-ul-Haq,Bowler,2023,2024,18
+496,Niraj Patel,Batter,2008,2009,9
+497,Nithish Kumar Reddy,All-Rounder,2023,2026,42
+498,Noor Ahmad,Bowler,2023,2026,51
+499,O Thomas,Bowler,2019,2019,4
+500,OA Shah,Batter,2010,2013,23
+501,OC McCoy,Bowler,2022,2023,8
+502,OF Smith,Bowler,2022,2022,6
+503,P Amarnath,Bowler,2008,2008,6
+504,P Awana,Bowler,2012,2014,33
+505,P Chopra,Batter / Squad,2018,2019,2
+506,P Dharmani,Batter / Squad,2008,2008,1
+507,P Dogra,Batter,2010,2013,13
+508,P Dubey,Bowler,2020,2025,5
+509,P Kumar,Bowler,2008,2017,119
+510,P Negi,Bowler,2012,2019,50
+511,P Nissanka,Batter,2026,2026,10
+512,P Parameswaran,Bowler,2011,2012,8
+513,P Prasanth,Batter / Squad,2011,2011,1
+514,P Ray Barman,Bowler,2019,2019,1
+515,P Sahu,Bowler,2016,2016,5
+516,P Simran Singh,Batter,2019,2026,66
+517,P Suyal,Bowler,2013,2015,5
+518,PA Patel,Wicketkeeper Batter,2008,2019,139
+519,PA Reddy,Batter,2012,2013,12
+520,PBB Rajapaksa,Batter,2022,2023,13
+521,PC Valthaty,Batter,2009,2013,23
+522,PD Collingwood,Batter,2010,2010,8
+523,PD Salt,Batter,2023,2026,40
+524,PH Solanki,Bowler,2022,2022,2
+525,PHKD Mendis,Bowler,2025,2025,5
+526,PJ Cummins,All-Rounder,2014,2026,80
+527,PJ Sangwan,Bowler,2008,2022,42
+528,PK Garg,Batter,2020,2023,23
+529,PM Sarvesh Kumar,Bowler,2008,2008,2
+530,PN Mankad,Batter / Squad,2022,2023,6
+531,PP Chawla,All-Rounder,2008,2024,192
+532,PP Hinge,Bowler,2026,2026,7
+533,PP Ojha,Bowler,2008,2015,92
+534,PP Shaw,Batter,2018,2024,79
+535,PR Shah,Batter / Squad,2008,2011,16
+536,PR Veer,Batter / Squad,2026,2026,6
+537,PSP Handscomb,Batter / Squad,2016,2016,2
+538,PV Tambe,Bowler,2013,2016,33
+539,PVD Chameera,Bowler,2022,2026,21
+540,PVSN Raju,Bowler,2025,2025,2
+541,PWA Mulder,Batter / Squad,2025,2025,1
+542,PWH de Silva,Bowler,2021,2025,37
+543,Pankaj Singh,Bowler,2008,2012,17
+544,Parvez Rasool,Bowler,2013,2016,11
+545,Prince Yadav,Bowler,2025,2026,20
+546,Priyansh Arya,Batter,2025,2026,31
+547,Q de Kock,Wicketkeeper Batter,2013,2026,118
+548,R Ashwin,All-Rounder,2009,2025,219
+549,R Bhatia,Bowler,2008,2017,95
+550,R Bishnoi,Batter / Squad,2009,2009,3
+551,R Dhawan,Bowler,2013,2024,39
+552,R Dravid,Batter,2008,2013,89
+553,R Goyal,Bowler,2023,2023,1
+554,R McLaren,Bowler,2010,2013,18
+555,R Minz,Batter / Squad,2025,2026,4
+556,R Ninan,Bowler,2011,2011,2
+557,R Parag,All-Rounder,2019,2026,97
+558,R Powell,Batter,2022,2026,39
+559,R Rampaul,Bowler,2013,2014,12
+560,R Ravindra,Batter,2024,2025,18
+561,R Sai Kishore,Bowler,2022,2026,28
+562,R Sanjay Yadav,Batter / Squad,2022,2022,1
+563,R Sathish,Batter,2010,2016,34
+564,R Sharma,Bowler,2010,2014,44
+565,R Shepherd,Bowler,2022,2026,33
+566,R Shukla,Bowler,2012,2014,7
+567,R Smaran,Batter / Squad,2026,2026,6
+568,R Tewatia,All-Rounder,2014,2026,124
+569,R Vinay Kumar,Bowler,2008,2018,104
+570,RA Bawa,Bowler,2022,2026,8
+571,RA Jadeja,All-Rounder,2008,2026,267
+572,RA Shaikh,Batter / Squad,2009,2009,1
+573,RA Tripathi,Batter,2017,2025,100
+574,RD Chahar,Bowler,2017,2026,80
+575,RD Gaikwad,Batter,2020,2026,85
+576,RD Rickelton,Wicketkeeper Batter,2025,2026,26
+577,RE Levi,Batter / Squad,2012,2012,6
+578,RE van der Merwe,Bowler,2009,2013,21
+579,RG More,Bowler,2015,2015,2
+580,RG Sharma,All-Rounder,2008,2026,281
+581,RJ Gleeson,Bowler,2024,2025,3
+582,RJ Harris,Bowler,2009,2013,37
+583,RJ Peterson,Bowler,2012,2012,5
+584,RJ Quiney,Batter,2009,2009,7
+585,RJW Topley,Bowler,2023,2025,6
+586,RK Bhui,Batter / Squad,2018,2024,4
+587,RK Singh,Batter,2018,2026,72
+588,RM Patidar,Batter,2021,2026,57
+589,RN ten Doeschate,Batter,2011,2015,29
+590,RP Meredith,Bowler,2021,2023,18
+591,RP Singh,Bowler,2008,2016,82
+592,RR Bhatkal,Batter / Squad,2012,2012,1
+593,RR Bose,Batter / Squad,2009,2009,1
+594,RR Pant,Wicketkeeper Batter,2016,2026,139
+595,RR Powar,Bowler,2008,2012,27
+596,RR Raje,Bowler,2008,2009,10
+597,RR Rossouw,Batter,2014,2024,22
+598,RR Sarwan,Batter / Squad,2008,2008,4
+599,RS Bopara,Batter,2009,2015,24
+600,RS Gavaskar,Batter / Squad,2010,2010,2
+601,RS Ghosh,Batter / Squad,2026,2026,1
+602,RS Hangargekar,Bowler,2023,2023,2
+603,RS Sodhi,Batter / Squad,2010,2010,3
+604,RT Ponting,Batter / Squad,2008,2013,10
+605,RV Gomez,Bowler,2011,2013,13
+606,RV Patel,Batter / Squad,2021,2023,9
+607,RV Pawar,Batter / Squad,2008,2008,1
+608,RV Uthappa,Wicketkeeper Batter,2008,2022,205
+609,RW Price,Batter / Squad,2011,2011,1
+610,Raghu Sharma,Bowler,2026,2026,6
+611,Rahmanullah Gurbaz,Batter,2023,2025,18
+612,Ramandeep Singh,Batter,2022,2026,38
+613,Rashid Khan,All-Rounder,2017,2026,153
+614,Rasikh Salam,Bowler,2019,2026,25
+615,Ravi Bishnoi,Bowler,2020,2026,86
+616,Ravi Singh,Batter / Squad,2026,2026,1
+617,S Anirudha,Batter,2008,2014,20
+618,S Aravind,Bowler,2011,2017,38
+619,S Arora,Batter,2026,2026,13
+620,S Badree,Bowler,2013,2017,12
+621,S Badrinath,Batter,2008,2013,94
+622,S Chanderpaul,Batter / Squad,2008,2008,3
+623,S Dhawan,Batter,2008,2024,222
+624,S Dube,Batter,2019,2026,92
+625,S Gopal,Bowler,2014,2024,52
+626,S Joseph,Bowler,2024,2024,1
+627,S Kaul,Bowler,2013,2022,55
+628,S Kaushik,Bowler,2016,2017,10
+629,S Ladda,Bowler,2010,2016,9
+630,S Lamichhane,Bowler,2018,2019,9
+631,S Midhun,Batter / Squad,2019,2019,1
+632,S Nadeem,Bowler,2011,2021,72
+633,S Narwal,Bowler,2010,2013,7
+634,S Rana,Batter / Squad,2011,2014,11
+635,S Randiv,Bowler,2011,2011,8
+636,S Sandeep Warrier,Bowler,2019,2024,10
+637,S Sohal,Batter,2008,2011,22
+638,S Sreesanth,Bowler,2008,2013,44
+639,S Sriram,Batter / Squad,2010,2011,2
+640,S Tyagi,Bowler,2009,2010,14
+641,S Vidyut,Batter,2008,2008,9
+642,SA Abbott,Bowler,2015,2022,3
+643,SA Asnodkar,Batter,2008,2011,20
+644,SA Yadav,Batter,2012,2026,179
+645,SB Bangar,Bowler,2008,2009,12
+646,SB Dubey,Batter,2024,2026,20
+647,SB Jakati,Bowler,2009,2017,59
+648,SB Joshi,Bowler,2008,2008,4
+649,SB Styris,Bowler,2008,2011,12
+650,SB Wagh,Bowler,2010,2011,8
+651,SC Ganguly,Batter,2008,2012,59
+652,SC Kuggeleijn,Bowler,2019,2019,2
+653,SD Chitnis,Bowler,2008,2012,11
+654,SD Hope,Batter,2024,2024,9
+655,SD Lad,Batter / Squad,2019,2019,1
+656,SE Bond,Bowler,2010,2010,8
+657,SE Marsh,Batter,2008,2017,71
+658,SE Rutherford,Batter,2019,2026,31
+659,SH Johnson,Bowler,2024,2026,12
+660,SJ Srivastava,Bowler,2010,2011,14
+661,SK Raina,All-Rounder,2008,2021,204
+662,SK Rasheed,Batter / Squad,2025,2025,5
+663,SK Trivedi,Bowler,2008,2013,76
+664,SK Warne,Bowler,2008,2011,55
+665,SL Malinga,Bowler,2009,2019,122
+666,SM Boland,Bowler,2016,2016,2
+667,SM Curran,All-Rounder,2019,2025,64
+668,SM Harwood,Bowler,2009,2009,3
+669,SM Katich,Batter,2008,2009,11
+670,SM Pollock,Bowler,2008,2008,13
+671,SMSM Senanayake,Bowler,2013,2013,8
+672,SN Khan,Batter,2015,2026,58
+673,SN Thakur,Bowler,2015,2026,114
+674,SO Hetmyer,Batter,2019,2026,94
+675,SP Fleming,Batter,2008,2008,10
+676,SP Goswami,Batter,2008,2020,31
+677,SP Jackson,Batter / Squad,2017,2022,9
+678,SP Narine,All-Rounder,2012,2026,201
+679,SPD Smith,Batter,2012,2021,103
+680,SR Dubey,Bowler,2026,2026,4
+681,SR Tendulkar,Batter,2008,2013,78
+682,SR Watson,All-Rounder,2008,2020,145
+683,SS Agarwal,Bowler,2017,2017,1
+684,SS Cottrell,Bowler,2020,2020,6
+685,SS Iyer,Batter,2015,2026,147
+686,SS Mishra,Bowler,2026,2026,2
+687,SS Mundhe,Batter / Squad,2011,2011,1
+688,SS Prabhudessai,Batter,2022,2024,11
+689,SS Sarkar,Bowler,2009,2009,2
+690,SS Shaikh,Batter / Squad,2009,2009,2
+691,SS Tiwary,Batter,2008,2021,92
+692,SSB Magala,Bowler,2023,2023,2
+693,ST Jayasuriya,Batter,2008,2010,30
+694,STR Binny,All-Rounder,2010,2019,95
+695,SU Parakh,Batter / Squad,2026,2026,4
+696,SV Samson,Wicketkeeper Batter,2013,2026,190
+697,SW Billings,Batter,2016,2022,30
+698,SW Tait,Bowler,2010,2013,21
+699,SZ Mulani,Bowler,2024,2024,2
+700,Sachin Baby,Batter,2013,2025,20
+701,Sakib Hussain,Bowler,2026,2026,11
+702,Salil Arora,Batter / Squad,2026,2026,1
+703,Salman Butt,Batter,2008,2008,7
+704,Sameer Rizvi,Batter,2024,2026,25
+705,Sandeep Sharma,Bowler,2013,2026,142
+706,Sanvir Singh,Batter / Squad,2023,2024,6
+707,Saurav Chauhan,Batter / Squad,2024,2024,3
+708,Sediqullah Atal,Batter / Squad,2025,2025,1
+709,Shahbaz Ahmed,All-Rounder,2020,2026,63
+710,Shahid Afridi,Bowler,2008,2008,10
+711,Shakib Al Hasan,All-Rounder,2011,2021,71
+712,Shashank Singh,Batter,2022,2026,54
+713,Shivam Mavi,Bowler,2018,2022,32
+714,Shivam Sharma,Bowler,2014,2015,5
+715,Shivam Singh,Batter / Squad,2024,2024,1
+716,Shivang Kumar,Bowler,2026,2026,13
+717,Shoaib Ahmed,Bowler,2009,2009,8
+718,Shoaib Akhtar,Bowler,2008,2008,3
+719,Shoaib Malik,Bowler,2008,2008,7
+720,Shubman Gill,Batter,2018,2026,134
+721,Sikandar Raza,Batter,2023,2024,9
+722,Simarjeet Singh,Bowler,2022,2025,14
+723,Sohail Tanvir,Bowler,2008,2008,11
+724,Sonu Yadav,Batter / Squad,0,0,0
+725,Subhransu Senapati,Batter / Squad,0,0,0
+726,Sumit Kumar,Batter / Squad,2024,2024,4
+727,Sunny Gupta,Batter / Squad,2012,2012,1
+728,Sunny Singh,Batter / Squad,2011,2011,6
+729,Suryansh Shedge,Batter,2025,2026,12
+730,Suyash Sharma,Bowler,2023,2026,39
+731,Swapnil Singh,Bowler,2016,2024,14
+732,T Banton,Batter / Squad,2020,2020,2
+733,T Dahiya,Batter / Squad,2026,2026,2
+734,T Henderson,Bowler,2009,2009,2
+735,T Kohler-Cadmore,Batter / Squad,2024,2024,3
+736,T Kohli,Batter / Squad,2008,2009,4
+737,T Mishra,Batter / Squad,2012,2012,1
+738,T Natarajan,Bowler,2017,2026,74
+739,T Shamsi,Bowler,2016,2021,5
+740,T Stubbs,Batter,2022,2026,47
+741,T Taibu,Batter / Squad,2008,2008,3
+742,T Thushara,Bowler,2009,2010,6
+743,T Vijay,Batter / Squad,2026,2026,1
+744,TA Boult,Bowler,2015,2026,124
+745,TD Paine,Batter / Squad,2011,2011,2
+746,TG Southee,Bowler,2011,2023,54
+747,TH David,Batter,2021,2026,66
+748,TK Curran,Bowler,2018,2021,13
+749,TL Seifert,Batter / Squad,2021,2026,6
+750,TL Suman,Batter,2009,2013,43
+751,TM Dilshan,Batter,2008,2013,51
+752,TM Head,Batter,2016,2026,53
+753,TM Srivastava,Batter / Squad,2008,2009,7
+754,TP Sudhindra,Bowler,2012,2012,3
+755,TR Birt,Batter / Squad,2011,2011,5
+756,TS Mills,Bowler,2017,2022,10
+757,TU Deshpande,Bowler,2020,2026,53
+758,Tanay Thyagarajan,Batter / Squad,0,0,0
+759,Tanush Kotian,Batter / Squad,2024,2024,1
+760,Tejas Baroka,Batter / Squad,2017,2017,1
+761,Tilak Varma,Batter,2022,2026,68
+762,U Kaul,Batter / Squad,2008,2008,5
+763,UA Birla,Batter / Squad,2013,2013,2
+764,UBT Chand,Batter,2011,2016,21
+765,UT Khawaja,Batter,2016,2016,6
+766,UT Yadav,Bowler,2010,2024,148
+767,Umar Gul,Bowler,2008,2008,6
+768,Umran Malik,Bowler,2021,2024,26
+769,Urvil Patel,Batter,2025,2026,10
+770,V Kaverappa,Bowler,2024,2024,1
+771,V Kohli,Batter,2008,2026,282
+772,V Nigam,Bowler,2025,2026,19
+773,V Pratap Singh,Bowler,2012,2012,9
+774,V Puthur,Bowler,2025,2025,5
+775,V Sehwag,Batter,2008,2015,104
+776,V Shankar,Batter,2014,2025,78
+777,V Suryavanshi,Batter,2025,2026,23
+778,V Viyaskanth,Bowler,2024,2024,3
+779,VG Arora,Bowler,2022,2026,43
+780,VH Zol,Batter / Squad,2014,2014,3
+781,VR Aaron,Bowler,2011,2022,52
+782,VR Iyer,Batter,2021,2026,68
+783,VRV Singh,Bowler,2008,2010,19
+784,VS Malik,Bowler,2009,2014,13
+785,VS Yeligati,Bowler,2008,2008,2
+786,VVS Laxman,Batter,2008,2011,20
+787,VY Mahesh,Bowler,2008,2012,17
+788,Vijaykumar Vyshak,Bowler,2023,2026,26
+789,Virat Singh,Batter / Squad,2021,2021,3
+790,Vishnu Vinod,Batter / Squad,2017,2026,7
+791,Vivrant Sharma,Batter / Squad,2023,2023,3
+792,W Jaffer,Batter,2008,2009,8
+793,W O'Rourke,Bowler,2025,2025,3
+794,WA Mota,Bowler,2008,2009,12
+795,WD Parnell,Bowler,2011,2023,33
+796,WG Jacks,Batter,2024,2026,28
+797,WP Saha,Wicketkeeper Batter,2008,2024,169
+798,WPUJC Vaas,Bowler,2008,2010,13
+799,Washington Sundar,All-Rounder,2017,2026,83
+800,X Thalaivan Sargunam,Batter / Squad,2013,2013,1
+801,XC Bartlett,Bowler,2025,2026,13
+802,Y Gnaneswara Rao,Batter / Squad,2011,2011,2
+803,Y Nagar,Batter,2009,2012,26
+804,Y Prithvi Raj,Bowler,2019,2019,2
+805,Y Venugopal Rao,Batter,2008,2014,65
+806,YA Abdulla,Bowler,2009,2010,11
+807,YBK Jaiswal,Batter,2020,2026,82
+808,YK Pathan,All-Rounder,2008,2019,174
+809,YS Chahal,Bowler,2013,2026,189
+810,YV Dhull,Batter / Squad,2023,2023,4
+811,YV Takawale,Batter,2008,2014,16
+812,Yash Dayal,Bowler,2022,2025,43
+813,Yash Raj Punja,Bowler,2026,2026,8
+814,Yash Thakur,Bowler,2023,2026,22
+815,Yashpal Singh,Batter / Squad,2009,2009,8
+816,Younis Khan,Batter / Squad,2008,2008,1
+817,Yudhvir Singh,Bowler,2023,2025,9
+818,Yuvraj Singh,All-Rounder,2008,2019,132
+819,Z Khan,Bowler,2008,2017,99
+820,Zeeshan Ansari,Bowler,2025,2025,10

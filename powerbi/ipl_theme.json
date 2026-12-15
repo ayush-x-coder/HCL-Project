@@ -1,0 +1,85 @@
+{
+  "name": "IPL Broadcast Dark & Gold",
+  "dataColors": [
+    "#F59E0B",
+    "#38BDF8",
+    "#10B981",
+    "#F43F5E",
+    "#A855F7",
+    "#EC4899",
+    "#14B8A6",
+    "#FB923C"
+  ],
+  "background": "#0B1220",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#F59E0B",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#F43F5E",
+  "maximum": "#10B981",
+  "center": "#F59E0B",
+  "minimum": "#F43F5E",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#131E36" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#243454" } },
+            "radius": 10
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 13
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0B1220" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#F59E0B" } },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#E2E8F0" } },
+            "background": { "solid": { "color": "#1A2947" } }
+          }
+        ]
+      }
+    }
+  }
+}

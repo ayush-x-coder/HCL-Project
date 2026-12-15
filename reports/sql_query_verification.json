@@ -1,0 +1,328 @@
+{
+  "orange_cap_winners_count": 19,
+  "purple_cap_winners_count": 19,
+  "latest_orange_caps": [
+    {
+      "season_year": 2026,
+      "player_name": "V Suryavanshi",
+      "primary_team_code": "RR",
+      "innings_batted": 16,
+      "not_outs": 0,
+      "runs_scored": 776,
+      "batting_average": 48.5,
+      "batting_strike_rate": 237.31,
+      "season_runs_dense_rank": 1
+    },
+    {
+      "season_year": 2025,
+      "player_name": "B Sai Sudharsan",
+      "primary_team_code": "GT",
+      "innings_batted": 15,
+      "not_outs": 1,
+      "runs_scored": 759,
+      "batting_average": 54.21,
+      "batting_strike_rate": 156.17,
+      "season_runs_dense_rank": 1
+    },
+    {
+      "season_year": 2024,
+      "player_name": "V Kohli",
+      "primary_team_code": "RCB",
+      "innings_batted": 15,
+      "not_outs": 3,
+      "runs_scored": 741,
+      "batting_average": 61.75,
+      "batting_strike_rate": 154.7,
+      "season_runs_dense_rank": 1
+    },
+    {
+      "season_year": 2023,
+      "player_name": "Shubman Gill",
+      "primary_team_code": "GT",
+      "innings_batted": 17,
+      "not_outs": 2,
+      "runs_scored": 890,
+      "batting_average": 59.33,
+      "batting_strike_rate": 157.8,
+      "season_runs_dense_rank": 1
+    },
+    {
+      "season_year": 2022,
+      "player_name": "JC Buttler",
+      "primary_team_code": "RR",
+      "innings_batted": 17,
+      "not_outs": 2,
+      "runs_scored": 863,
+      "batting_average": 57.53,
+      "batting_strike_rate": 149.05,
+      "season_runs_dense_rank": 1
+    }
+  ],
+  "latest_purple_caps": [
+    {
+      "season_year": 2026,
+      "player_name": "K Rabada",
+      "primary_team_code": "GT",
+      "innings_bowled": 17,
+      "overs_bowled": 64.4,
+      "wickets_taken": 29,
+      "economy_rate": 9.68,
+      "season_wickets_dense_rank": 1
+    },
+    {
+      "season_year": 2025,
+      "player_name": "M Prasidh Krishna",
+      "primary_team_code": "GT",
+      "innings_bowled": 15,
+      "overs_bowled": 59.0,
+      "wickets_taken": 25,
+      "economy_rate": 8.27,
+      "season_wickets_dense_rank": 1
+    },
+    {
+      "season_year": 2024,
+      "player_name": "HV Patel",
+      "primary_team_code": "PBKS",
+      "innings_bowled": 14,
+      "overs_bowled": 49.0,
+      "wickets_taken": 24,
+      "economy_rate": 9.73,
+      "season_wickets_dense_rank": 1
+    },
+    {
+      "season_year": 2023,
+      "player_name": "Mohammed Shami",
+      "primary_team_code": "GT",
+      "innings_bowled": 17,
+      "overs_bowled": 65.0,
+      "wickets_taken": 28,
+      "economy_rate": 8.03,
+      "season_wickets_dense_rank": 1
+    },
+    {
+      "season_year": 2022,
+      "player_name": "YS Chahal",
+      "primary_team_code": "RR",
+      "innings_bowled": 17,
+      "overs_bowled": 68.0,
+      "wickets_taken": 27,
+      "economy_rate": 7.75,
+      "season_wickets_dense_rank": 1
+    }
+  ],
+  "unbeaten_seasons_sample": [
+    {
+      "season_year": 2015,
+      "player_name": "SS Tiwary",
+      "innings_batted": 6,
+      "not_outs": 6,
+      "dismissals": 0,
+      "runs_scored": 109,
+      "batting_average": null,
+      "batting_strike_rate": 139.74
+    },
+    {
+      "season_year": 2020,
+      "player_name": "Gurkeerat Singh",
+      "innings_batted": 5,
+      "not_outs": 5,
+      "dismissals": 0,
+      "runs_scored": 71,
+      "batting_average": null,
+      "batting_strike_rate": 88.75
+    },
+    {
+      "season_year": 2010,
+      "player_name": "AB McDonald",
+      "innings_batted": 3,
+      "not_outs": 3,
+      "dismissals": 0,
+      "runs_scored": 65,
+      "batting_average": null,
+      "batting_strike_rate": 125.0
+    },
+    {
+      "season_year": 2021,
+      "player_name": "Harpreet Brar",
+      "innings_batted": 5,
+      "not_outs": 5,
+      "dismissals": 0,
+      "runs_scored": 64,
+      "batting_average": null,
+      "batting_strike_rate": 110.34
+    },
+    {
+      "season_year": 2026,
+      "player_name": "Shahbaz Ahmed",
+      "innings_batted": 2,
+      "not_outs": 2,
+      "dismissals": 0,
+      "runs_scored": 58,
+      "batting_average": null,
+      "batting_strike_rate": 141.46
+    }
+  ],
+  "zero_ball_innings_sample": [
+    {
+      "season_year": 2008,
+      "player_name": "A Kumble",
+      "match_id": 336012,
+      "runs_scored": 0,
+      "balls_faced": 0,
+      "not_out_flag": 1,
+      "safe_strike_rate": null
+    },
+    {
+      "season_year": 2009,
+      "player_name": "A Kumble",
+      "match_id": 392213,
+      "runs_scored": 0,
+      "balls_faced": 0,
+      "not_out_flag": 1,
+      "safe_strike_rate": null
+    },
+    {
+      "season_year": 2013,
+      "player_name": "A Mishra",
+      "match_id": 598004,
+      "runs_scored": 0,
+      "balls_faced": 0,
+      "not_out_flag": 0,
+      "safe_strike_rate": null
+    },
+    {
+      "season_year": 2013,
+      "player_name": "A Mishra",
+      "match_id": 598065,
+      "runs_scored": 0,
+      "balls_faced": 0,
+      "not_out_flag": 0,
+      "safe_strike_rate": null
+    },
+    {
+      "season_year": 2011,
+      "player_name": "A Mithun",
+      "match_id": 501232,
+      "runs_scored": 0,
+      "balls_faced": 0,
+      "not_out_flag": 1,
+      "safe_strike_rate": null
+    }
+  ],
+  "bowling_rank_ties_sample": [
+    {
+      "season_year": 2025,
+      "shared_rank": 3,
+      "tied_players_count": 2,
+      "tied_players": "JR Hazlewood (22w), TA Boult (22w)"
+    },
+    {
+      "season_year": 2023,
+      "shared_rank": 2,
+      "tied_players_count": 2,
+      "tied_players": "MM Sharma (27w), Rashid Khan (27w)"
+    },
+    {
+      "season_year": 2021,
+      "shared_rank": 3,
+      "tied_players_count": 2,
+      "tied_players": "JJ Bumrah (21w), SN Thakur (21w)"
+    },
+    {
+      "season_year": 2018,
+      "shared_rank": 2,
+      "tied_players_count": 2,
+      "tied_players": "Rashid Khan (21w), S Kaul (21w)"
+    },
+    {
+      "season_year": 2013,
+      "shared_rank": 3,
+      "tied_players_count": 2,
+      "tied_players": "Harbhajan Singh (24w), MG Johnson (24w)"
+    },
+    {
+      "season_year": 2010,
+      "shared_rank": 2,
+      "tied_players_count": 3,
+      "tied_players": "A Kumble (17w), A Mishra (17w), Harbhajan Singh (17w)"
+    },
+    {
+      "season_year": 2008,
+      "shared_rank": 2,
+      "tied_players_count": 2,
+      "tied_players": "SK Warne (19w), S Sreesanth (19w)"
+    },
+    {
+      "season_year": 2008,
+      "shared_rank": 3,
+      "tied_players_count": 4,
+      "tied_players": "SR Watson (17w), MS Gony (17w), PP Chawla (17w), JA Morkel (17w)"
+    }
+  ],
+  "phase_splits_sample": [
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Powerplay",
+      "phase_runs": 722,
+      "phase_balls": 606,
+      "phase_sr": 119.14
+    },
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Middle",
+      "phase_runs": 2572,
+      "phase_balls": 1959,
+      "phase_sr": 131.29
+    },
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Death",
+      "phase_runs": 1868,
+      "phase_balls": 838,
+      "phase_sr": 222.91
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Powerplay",
+      "phase_runs": 3316,
+      "phase_balls": 2398,
+      "phase_sr": 138.28
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Middle",
+      "phase_runs": 2621,
+      "phase_balls": 1944,
+      "phase_sr": 134.83
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Death",
+      "phase_runs": 628,
+      "phase_balls": 355,
+      "phase_sr": 176.9
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Powerplay",
+      "phase_runs": 59,
+      "phase_balls": 72,
+      "phase_sr": 81.94
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Middle",
+      "phase_runs": 1912,
+      "phase_balls": 1903,
+      "phase_sr": 100.47
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Death",
+      "phase_runs": 3468,
+      "phase_balls": 1982,
+      "phase_sr": 174.97
+    }
+  ],
+  "all_assertions_passed": true
+}

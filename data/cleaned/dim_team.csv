@@ -1,0 +1,16 @@
+team_id,canonical_team_name,team_short_code,primary_color,is_active
+1,Chennai Super Kings,CSK,#F9CD05,1
+2,Deccan Chargers,DEC,#366293,0
+3,Delhi Capitals,DC,#0078BC,1
+4,Gujarat Lions,GL,#E04F16,0
+5,Gujarat Titans,GT,#1B2133,1
+6,Kochi Tuskers Kerala,KTK,#F15A24,0
+7,Kolkata Knight Riders,KKR,#3A225D,1
+8,Lucknow Super Giants,LSG,#00AEEF,1
+9,Mumbai Indians,MI,#004BA0,1
+10,Pune Warriors India,PWI,#2F9BE3,0
+11,Punjab Kings,PBKS,#DD1F2D,1
+12,Rajasthan Royals,RR,#EA1A85,1
+13,Rising Pune Supergiant,RPS,#D11D9B,0
+14,Royal Challengers Bengaluru,RCB,#EC1C24,1
+15,Sunrisers Hyderabad,SRH,#FF822A,1

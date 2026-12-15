@@ -1,0 +1,377 @@
+{
+  "top_bat": [
+    {
+      "player_name": "V Kohli",
+      "runs": 9336,
+      "sr": 134.8
+    },
+    {
+      "player_name": "RG Sharma",
+      "runs": 7329,
+      "sr": 132.92
+    },
+    {
+      "player_name": "S Dhawan",
+      "runs": 6769,
+      "sr": 127.14
+    },
+    {
+      "player_name": "DA Warner",
+      "runs": 6565,
+      "sr": 139.77
+    },
+    {
+      "player_name": "KL Rahul",
+      "runs": 5815,
+      "sr": 139.15
+    },
+    {
+      "player_name": "SK Raina",
+      "runs": 5528,
+      "sr": 136.73
+    },
+    {
+      "player_name": "MS Dhoni",
+      "runs": 5439,
+      "sr": 137.45
+    },
+    {
+      "player_name": "AM Rahane",
+      "runs": 5367,
+      "sr": 125.6
+    },
+    {
+      "player_name": "SV Samson",
+      "runs": 5181,
+      "sr": 141.13
+    },
+    {
+      "player_name": "AB de Villiers",
+      "runs": 5162,
+      "sr": 151.69
+    }
+  ],
+  "top_bowl": [
+    {
+      "player_name": "YS Chahal",
+      "wickets": 233,
+      "econ": 8.05
+    },
+    {
+      "player_name": "B Kumar",
+      "wickets": 226,
+      "econ": 7.71
+    },
+    {
+      "player_name": "SP Narine",
+      "wickets": 207,
+      "econ": 6.79
+    },
+    {
+      "player_name": "PP Chawla",
+      "wickets": 192,
+      "econ": 7.96
+    },
+    {
+      "player_name": "JJ Bumrah",
+      "wickets": 187,
+      "econ": 7.34
+    },
+    {
+      "player_name": "R Ashwin",
+      "wickets": 187,
+      "econ": 7.2
+    },
+    {
+      "player_name": "DJ Bravo",
+      "wickets": 183,
+      "econ": 8.38
+    },
+    {
+      "player_name": "RA Jadeja",
+      "wickets": 180,
+      "econ": 7.71
+    },
+    {
+      "player_name": "Rashid Khan",
+      "wickets": 179,
+      "econ": 7.28
+    },
+    {
+      "player_name": "A Mishra",
+      "wickets": 174,
+      "econ": 7.38
+    }
+  ],
+  "season_trend": [
+    {
+      "season_year": 2008,
+      "matches": 58,
+      "run_rate": 8.31,
+      "six_pct_per_ball": 4.8,
+      "total_sixes": 622
+    },
+    {
+      "season_year": 2009,
+      "matches": 57,
+      "run_rate": 7.48,
+      "six_pct_per_ball": 3.87,
+      "total_sixes": 506
+    },
+    {
+      "season_year": 2010,
+      "matches": 60,
+      "run_rate": 8.13,
+      "six_pct_per_ball": 4.2,
+      "total_sixes": 585
+    },
+    {
+      "season_year": 2011,
+      "matches": 73,
+      "run_rate": 7.73,
+      "six_pct_per_ball": 3.89,
+      "total_sixes": 639
+    },
+    {
+      "season_year": 2012,
+      "matches": 74,
+      "run_rate": 7.83,
+      "six_pct_per_ball": 4.25,
+      "total_sixes": 731
+    },
+    {
+      "season_year": 2013,
+      "matches": 76,
+      "run_rate": 7.68,
+      "six_pct_per_ball": 3.83,
+      "total_sixes": 674
+    },
+    {
+      "season_year": 2014,
+      "matches": 60,
+      "run_rate": 8.2,
+      "six_pct_per_ball": 5.16,
+      "total_sixes": 714
+    },
+    {
+      "season_year": 2015,
+      "matches": 59,
+      "run_rate": 8.37,
+      "six_pct_per_ball": 5.27,
+      "total_sixes": 692
+    },
+    {
+      "season_year": 2016,
+      "matches": 60,
+      "run_rate": 8.31,
+      "six_pct_per_ball": 4.68,
+      "total_sixes": 638
+    },
+    {
+      "season_year": 2017,
+      "matches": 59,
+      "run_rate": 8.41,
+      "six_pct_per_ball": 5.27,
+      "total_sixes": 705
+    },
+    {
+      "season_year": 2018,
+      "matches": 60,
+      "run_rate": 8.65,
+      "six_pct_per_ball": 6.32,
+      "total_sixes": 872
+    },
+    {
+      "season_year": 2019,
+      "matches": 60,
+      "run_rate": 8.41,
+      "six_pct_per_ball": 5.67,
+      "total_sixes": 784
+    },
+    {
+      "season_year": 2020,
+      "matches": 60,
+      "run_rate": 8.29,
+      "six_pct_per_ball": 5.24,
+      "total_sixes": 734
+    },
+    {
+      "season_year": 2021,
+      "matches": 60,
+      "run_rate": 8.05,
+      "six_pct_per_ball": 4.95,
+      "total_sixes": 687
+    },
+    {
+      "season_year": 2022,
+      "matches": 74,
+      "run_rate": 8.54,
+      "six_pct_per_ball": 6.2,
+      "total_sixes": 1062
+    },
+    {
+      "season_year": 2023,
+      "matches": 74,
+      "run_rate": 8.99,
+      "six_pct_per_ball": 6.56,
+      "total_sixes": 1124
+    },
+    {
+      "season_year": 2024,
+      "matches": 71,
+      "run_rate": 9.56,
+      "six_pct_per_ball": 7.73,
+      "total_sixes": 1260
+    },
+    {
+      "season_year": 2025,
+      "matches": 74,
+      "run_rate": 9.63,
+      "six_pct_per_ball": 7.88,
+      "total_sixes": 1300
+    },
+    {
+      "season_year": 2026,
+      "matches": 74,
+      "run_rate": 9.88,
+      "six_pct_per_ball": 8.56,
+      "total_sixes": 1426
+    }
+  ],
+  "era_run_rates": [
+    {
+      "era_label": "2008-2012 (Founding Era)",
+      "avg_run_rate": 7.89,
+      "sixes": 3083,
+      "fours": 8551
+    },
+    {
+      "era_label": "2013-2017 (Expansion Era)",
+      "avg_run_rate": 8.16,
+      "sixes": 3423,
+      "fours": 8461
+    },
+    {
+      "era_label": "2018-2021 (Modern Era)",
+      "avg_run_rate": 8.35,
+      "sixes": 3077,
+      "fours": 6433
+    },
+    {
+      "era_label": "2022-2026 (10-Team / Impact Sub Era)",
+      "avg_run_rate": 9.31,
+      "sixes": 6172,
+      "fours": 10954
+    }
+  ],
+  "phase_comparison": [
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Death",
+      "runs": 1868,
+      "sr": 222.91
+    },
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Middle",
+      "runs": 2572,
+      "sr": 131.29
+    },
+    {
+      "player_name": "AB de Villiers",
+      "match_phase": "Powerplay",
+      "runs": 722,
+      "sr": 119.14
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Death",
+      "runs": 628,
+      "sr": 176.9
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Middle",
+      "runs": 2621,
+      "sr": 134.83
+    },
+    {
+      "player_name": "DA Warner",
+      "match_phase": "Powerplay",
+      "runs": 3316,
+      "sr": 138.28
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Death",
+      "runs": 3468,
+      "sr": 174.97
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Middle",
+      "runs": 1912,
+      "sr": 100.47
+    },
+    {
+      "player_name": "MS Dhoni",
+      "match_phase": "Powerplay",
+      "runs": 59,
+      "sr": 81.94
+    },
+    {
+      "player_name": "RG Sharma",
+      "match_phase": "Death",
+      "runs": 1527,
+      "sr": 181.14
+    },
+    {
+      "player_name": "RG Sharma",
+      "match_phase": "Middle",
+      "runs": 3238,
+      "sr": 122.51
+    },
+    {
+      "player_name": "RG Sharma",
+      "match_phase": "Powerplay",
+      "runs": 2564,
+      "sr": 126.43
+    },
+    {
+      "player_name": "SA Yadav",
+      "match_phase": "Death",
+      "runs": 834,
+      "sr": 178.21
+    },
+    {
+      "player_name": "SA Yadav",
+      "match_phase": "Middle",
+      "runs": 2730,
+      "sr": 144.14
+    },
+    {
+      "player_name": "SA Yadav",
+      "match_phase": "Powerplay",
+      "runs": 1017,
+      "sr": 141.05
+    },
+    {
+      "player_name": "V Kohli",
+      "match_phase": "Death",
+      "runs": 1573,
+      "sr": 188.38
+    },
+    {
+      "player_name": "V Kohli",
+      "match_phase": "Middle",
+      "runs": 4286,
+      "sr": 125.8
+    },
+    {
+      "player_name": "V Kohli",
+      "match_phase": "Powerplay",
+      "runs": 3477,
+      "sr": 129.55
+    }
+  ]
+}
